@@ -1,0 +1,5 @@
+C:\Users\Mcs19\Codigos\Rolemaster\Programas\Maneuvers\TestRosolution.exe
+C:\Users\Mcs19\Codigos\Rolemaster\Programas\Maneuvers\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\Programas\Maneuvers\TestRosolution.deps.json
+C:\Users\Mcs19\Codigos\Rolemaster\Programas\Maneuvers\TestRosolution.runtimeconfig.json
+C:\Users\Mcs19\Codigos\Rolemaster\Programas\Maneuvers\TestRosolution.pdb

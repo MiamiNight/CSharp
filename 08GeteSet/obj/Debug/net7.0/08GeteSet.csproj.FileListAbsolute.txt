@@ -1,0 +1,14 @@
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\C#\08GeteSet\bin\Debug\net7.0\08GeteSet.exe
+C:\Users\Mcs19\Codigos\C#\08GeteSet\bin\Debug\net7.0\08GeteSet.deps.json
+C:\Users\Mcs19\Codigos\C#\08GeteSet\bin\Debug\net7.0\08GeteSet.runtimeconfig.json
+C:\Users\Mcs19\Codigos\C#\08GeteSet\bin\Debug\net7.0\08GeteSet.dll
+C:\Users\Mcs19\Codigos\C#\08GeteSet\bin\Debug\net7.0\08GeteSet.pdb
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.dll
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\refint\08GeteSet.dll
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.pdb
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\08GeteSet.genruntimeconfig.cache
+C:\Users\Mcs19\Codigos\C#\08GeteSet\obj\Debug\net7.0\ref\08GeteSet.dll

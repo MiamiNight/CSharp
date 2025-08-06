@@ -1,0 +1,28 @@
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\bin\Debug\net7.0\TestRosolution.exe
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\bin\Debug\net7.0\TestRosolution.deps.json
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\bin\Debug\net7.0\TestRosolution.runtimeconfig.json
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\bin\Debug\net7.0\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\bin\Debug\net7.0\TestRosolution.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\refint\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\TestRosolution.genruntimeconfig.cache
+C:\Users\Mcs19\Codigos\Rolemaster\TestRosolution\obj\Debug\net7.0\ref\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\bin\Debug\net7.0\TestRosolution.exe
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\bin\Debug\net7.0\TestRosolution.deps.json
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\bin\Debug\net7.0\TestRosolution.runtimeconfig.json
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\bin\Debug\net7.0\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\bin\Debug\net7.0\TestRosolution.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\refint\TestRosolution.dll
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\TestRosolution.genruntimeconfig.cache
+C:\Users\Mcs19\Codigos\Rolemaster\VS Code\Test Resolution\obj\Debug\net7.0\ref\TestRosolution.dll

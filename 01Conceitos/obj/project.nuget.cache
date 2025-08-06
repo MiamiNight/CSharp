@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "E64gxEadBG+3/JslDTPRMb31ue2ypTqDW/7EF8J/aYYXbPVdEOhAb9yTxJXS/rL6k6k8ycCe3QYGZJcaesm0qg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mcs19\\Codigos\\C#\\01Conceitos\\01Conceitos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.14\\microsoft.netcore.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.14\\microsoft.windowsdesktop.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.14\\microsoft.aspnetcore.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.14\\microsoft.netcore.app.host.win-x64.7.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

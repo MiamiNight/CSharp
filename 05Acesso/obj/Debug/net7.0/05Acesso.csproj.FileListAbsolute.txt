@@ -1,0 +1,5 @@
+C:\Users\Mcs19\Codigos\C#\05Acesso\obj\Debug\net7.0\05Acesso.csproj.AssemblyReference.cache
+C:\Users\Mcs19\Codigos\C#\05Acesso\obj\Debug\net7.0\05Acesso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\C#\05Acesso\obj\Debug\net7.0\05Acesso.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\C#\05Acesso\obj\Debug\net7.0\05Acesso.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\C#\05Acesso\obj\Debug\net7.0\05Acesso.csproj.CoreCompileInputs.cache

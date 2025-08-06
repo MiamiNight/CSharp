@@ -1,0 +1,22 @@
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe.config
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\bin\Debug\Maneuvers.pdb
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.csproj.AssemblyReference.cache
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.exe
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.pdb
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe.manifest
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\bin\Debug\Maneuvers.application
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.exe.manifest
+C:\Users\Mcs19\source\repos\Maneuvers\Maneuvers\obj\Debug\Maneuvers.application
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe.config
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe.manifest
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\bin\Debug\Maneuvers.application
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\bin\Debug\Maneuvers.exe
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\bin\Debug\Maneuvers.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.csproj.AssemblyReference.cache
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.exe.manifest
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.application
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.exe
+C:\Users\Mcs19\Codigos\Rolemaster\VS Comunity Projects\Maneuvers\Código\Maneuvers\Maneuvers\obj\Debug\Maneuvers.pdb

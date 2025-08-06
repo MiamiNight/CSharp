@@ -1,0 +1,14 @@
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\bin\Debug\net8.0\Weight Penalty.exe
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\bin\Debug\net8.0\Weight Penalty.deps.json
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\bin\Debug\net8.0\Weight Penalty.runtimeconfig.json
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\bin\Debug\net8.0\Weight Penalty.dll
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\bin\Debug\net8.0\Weight Penalty.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.dll
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\refint\Weight Penalty.dll
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.pdb
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\Weight Penalty.genruntimeconfig.cache
+C:\Users\Mcs19\Codigos\Rolemaster\Weight Penalty\obj\Debug\net8.0\ref\Weight Penalty.dll

@@ -1,0 +1,15 @@
+C:\Users\Mcs19\Codigos\C#\02metodos\bin\Debug\net7.0\02metodos.exe
+C:\Users\Mcs19\Codigos\C#\02metodos\bin\Debug\net7.0\02metodos.deps.json
+C:\Users\Mcs19\Codigos\C#\02metodos\bin\Debug\net7.0\02metodos.runtimeconfig.json
+C:\Users\Mcs19\Codigos\C#\02metodos\bin\Debug\net7.0\02metodos.dll
+C:\Users\Mcs19\Codigos\C#\02metodos\bin\Debug\net7.0\02metodos.pdb
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.csproj.AssemblyReference.cache
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.AssemblyInfoInputs.cache
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.AssemblyInfo.cs
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.csproj.CoreCompileInputs.cache
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.dll
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\refint\02metodos.dll
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.pdb
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\02metodos.genruntimeconfig.cache
+C:\Users\Mcs19\Codigos\C#\02metodos\obj\Debug\net7.0\ref\02metodos.dll

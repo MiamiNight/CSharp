@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "+p8EnjyiAjrG9gEOr9S+oPmZujRMHuYwGxVdTO3QbmYOtxrXUgLhUm1wyLFO6pm0dxuqB7rGjkcdTdHPi/JSLQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mcs19\\Codigos\\Rolemaster\\VS Code\\Test Resolution\\TestRosolution.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.14\\microsoft.netcore.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.14\\microsoft.windowsdesktop.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.14\\microsoft.aspnetcore.app.ref.7.0.14.nupkg.sha512",
+    "C:\\Users\\Mcs19\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.14\\microsoft.netcore.app.host.win-x64.7.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
